@@ -13,5 +13,5 @@ database_skip_final_snapshot = true
 
 ec2_instance_type = "t3.small"
 
-application_repo_url = "https://github.com/earlier-contributor/CloudOpsTracker-AWS-3Tier.git"
+application_repo_url = "https://github.com/jasjohal200/cloudops-incident-tracker-aws.git"
 application_git_ref  = "stage"
