@@ -7,7 +7,7 @@ provider "aws" {
       Environment = var.environment
       ManagedBy   = "terraform"
       Stack       = "platform"
-      Owner       = "Earlier Contributor"
+      Owner       = "jas-johal"
     }
   }
 }
