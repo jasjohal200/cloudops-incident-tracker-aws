@@ -23,7 +23,7 @@ provider "aws" {
       Environment = "shared"
       ManagedBy   = "terraform"
       Stack       = "bootstrap"
-      Owner       = "Earlier Contributor"
+      Owner       = "jas-johal"
     }
   }
 }
