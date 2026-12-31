@@ -1,6 +1,6 @@
 # CloudOps Incident Tracker (AWS)
 
-> **Project contributors:** Jas Johal (@jasjohal200) and Earlier Contributor (@earlier-contributor). **Original repository:** [earlier-contributor/CloudOpsTracker-AWS-3Tier](https://github.com/earlier-contributor/CloudOpsTracker-AWS-3Tier).
+> **Contributors:** Jas Johal (@jasjohal200) and an earlier contributor whose personal identifiers are omitted by agreement. Earlier contributions remain in the project history.
 
 An incident-tracking application for cloud operations teams, built as a
 three-tier system on AWS: a web front end, a REST API, and a SQL Server
