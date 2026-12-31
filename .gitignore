@@ -23,3 +23,8 @@ Thumbs.db
 
 # Local project archives
 *.zip
+
+# Python support tooling
+__pycache__/
+*.pyc
+
