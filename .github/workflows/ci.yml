@@ -1,0 +1,23 @@
+name: CI (Python support tooling)
+
+# Credential-free checks for the Python incident tooling.
+# Terraform validation runs in network-ci.yml and platform-ci.yml.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile Python sources
+        run: python -m compileall -q scripts tests
+      - name: Run incident-check unit tests
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
